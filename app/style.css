@@ -1,6 +1,7 @@
 /* DealHunt's look: a dark Black Friday header with an amber accent, a warm
-   paper background, and compact white deal cards. No web fonts, no images:
-   everything here is plain CSS, so the first load is tiny. */
+   paper background, and compact white deal cards. No web fonts: everything
+   here is plain CSS, and every product photo is a local file under app/img/,
+   so the first load stays tiny. */
 
 * {
   box-sizing: border-box;
@@ -146,9 +147,46 @@ header p {
   background: #fff;
   border: 1px solid #e6ddcb;
   border-radius: 12px;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- product hero: the photo leads the card, promo style ---- */
+
+.hero {
+  position: relative;
+  background: #fff;
+  border-bottom: 1px solid #e6ddcb;
+}
+
+.hero img {
+  width: 100%;
+  height: 210px;
+  object-fit: contain;
+  display: block;
+  background: #fff;
+}
+
+.off-hero {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #0b5d3b;
+  color: #fff;
+  font-weight: 800;
+  font-size: 15px;
+  border-radius: 6px;
+  padding: 4px 9px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.card-body {
   padding: 14px 16px 12px;
   display: flex;
   flex-direction: column;
+  flex: 1;
 }
 
 .card h3 {

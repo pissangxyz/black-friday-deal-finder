@@ -47,6 +47,8 @@ function verdictBadge(deal) {
 
 export function dealCard(deal) {
   return `<article class="card">
+  <div class="hero"><img src="img/${escapeHtml(deal.id)}.jpg" alt="${escapeHtml(deal.title)}" loading="lazy"><span class="off-hero">−${percentOff(deal)}%</span></div>
+  <div class="card-body">
   <h3>${escapeHtml(deal.title)}</h3>
   <p class="meta"><span class="store">${escapeHtml(deal.store)}</span><span class="cat">${escapeHtml(deal.category)}</span></p>
   <p class="price"><strong>${usd(deal.price)}</strong> <s>${usd(deal.was)}</s> <span class="off">−${percentOff(deal)}%</span></p>
@@ -54,6 +56,7 @@ export function dealCard(deal) {
   <p class="verdict-line">${verdictBadge(deal)} <span class="evidence">${escapeHtml(deal.evidence)}</span></p>
   <p class="checked">Checked ${checkedLabel(deal.checked)} · ${escapeHtml(deal.source)}</p>
   <p><a class="go" href="${escapeHtml(deal.url)}" target="_blank" rel="noopener">View at ${escapeHtml(deal.store)} →</a></p>
+  </div>
 </article>`;
 }
 
