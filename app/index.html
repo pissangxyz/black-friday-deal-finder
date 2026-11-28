@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHunt — Real Black Friday deals, checked tonight</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Deal<span class="hunt">Hunt</span></h1>
+    <p>Real Black Friday deals, checked tonight — every price read at the store or in a deals source that names it.</p>
+  </div>
+</header>
+<div class="wrap">
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Search a product, store or category…" aria-label="Search deals">
+    <label>Sort
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest saving</option>
+        <option value="low">Lowest price</option>
+        <option value="high">Highest price</option>
+      </select>
+    </label>
+  </div>
+  <p id="count">Showing 20 of 20 deals</p>
+  <main id="app"></main>
+  <footer>
+    <p><strong>How these deals were checked:</strong> each price was read live on Nov 28, 2026 at the store's own product page or in a deals source that names the store. The check time and source sit on every card. The discount on each card is computed from its sale and usual prices.</p>
+    <p><strong>Is it really a deal?</strong> NEW LOW means the lowest price anyone has recorded for it. STRONG PRICE means a deep cut on a current product. ROUTINE SALE means a real discount, but a small one.</p>
+    <p>DealHunt is an independent deal finder. Store names belong to their owners; links go to the stores themselves.</p>
+  </footer>
+</div>
+</body>
+</html>

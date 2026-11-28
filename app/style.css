@@ -1,0 +1,310 @@
+/* DealHunt's look: a dark Black Friday header with an amber accent, a warm
+   paper background, and compact white deal cards. No web fonts, no images:
+   everything here is plain CSS, so the first load is tiny. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #faf6ef;
+  color: #1d1a16;
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+a {
+  color: #0b5d3b;
+}
+
+.wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---- header ---- */
+
+header {
+  background: #16130f;
+  color: #f5efe4;
+  padding: 22px 0 18px;
+  border-bottom: 4px solid #e8a100;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: -0.5px;
+}
+
+header h1 .hunt {
+  color: #f5b90d;
+}
+
+header p {
+  margin: 4px 0 0;
+  color: #cfc6b4;
+  font-size: 15px;
+}
+
+/* ---- toolbar ---- */
+
+.toolbar {
+  padding: 16px 0 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.toolbar input[type="search"] {
+  flex: 1 1 280px;
+  min-width: 200px;
+  padding: 11px 14px;
+  font: inherit;
+  border: 2px solid #d8cfbc;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.toolbar input[type="search"]:focus {
+  outline: 2px solid #e8a100;
+  border-color: #e8a100;
+}
+
+.toolbar label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.toolbar select {
+  padding: 10px 8px;
+  font: inherit;
+  border: 2px solid #d8cfbc;
+  border-radius: 8px;
+  background: #fff;
+}
+
+#count {
+  margin: 2px 0 0;
+  color: #6b6152;
+  font-size: 14px;
+}
+
+/* ---- filter chips ---- */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.chips-label {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6b6152;
+  margin-right: 4px;
+}
+
+.chip {
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 14px;
+  border: 1.5px solid #d8cfbc;
+  border-radius: 999px;
+  background: #fff;
+  color: #1d1a16;
+  cursor: pointer;
+}
+
+.chip:hover {
+  border-color: #e8a100;
+}
+
+.chip.on {
+  background: #16130f;
+  border-color: #16130f;
+  color: #f5b90d;
+  font-weight: 700;
+}
+
+/* ---- deal grid ---- */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 18px 0 8px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e6ddcb;
+  border-radius: 12px;
+  padding: 14px 16px 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.meta {
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+
+.store {
+  display: inline-block;
+  background: #16130f;
+  color: #f5efe4;
+  border-radius: 5px;
+  padding: 2px 8px;
+  font-weight: 700;
+  margin-right: 6px;
+}
+
+.cat {
+  color: #6b6152;
+}
+
+.price {
+  margin: 0;
+  font-size: 15px;
+}
+
+.price strong {
+  font-size: 24px;
+  color: #0b5d3b;
+}
+
+.price s {
+  color: #8a7f6d;
+  margin-left: 4px;
+}
+
+.off {
+  display: inline-block;
+  background: #0b5d3b;
+  color: #fff;
+  font-weight: 800;
+  font-size: 14px;
+  border-radius: 5px;
+  padding: 2px 7px;
+  margin-left: 6px;
+}
+
+.save {
+  margin: 2px 0 8px;
+  font-size: 13px;
+  color: #0b5d3b;
+  font-weight: 600;
+}
+
+.verdict-line {
+  margin: 0 0 8px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.verdict {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  border-radius: 4px;
+  padding: 2px 6px;
+  margin-right: 4px;
+  white-space: nowrap;
+}
+
+.verdict-new-low {
+  background: #0b5d3b;
+  color: #fff;
+}
+
+.verdict-strong {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.verdict-routine {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.evidence {
+  color: #4a4238;
+}
+
+.checked {
+  margin: auto 0 10px;
+  font-size: 12px;
+  color: #8a7f6d;
+}
+
+.go {
+  display: inline-block;
+  background: #e8a100;
+  color: #16130f;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+}
+
+.go:hover {
+  background: #f5b90d;
+}
+
+.empty {
+  background: #fff;
+  border: 1px solid #e6ddcb;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+}
+
+/* ---- footer ---- */
+
+footer {
+  border-top: 1px solid #e6ddcb;
+  margin-top: 28px;
+  padding: 18px 0 40px;
+  color: #6b6152;
+  font-size: 13px;
+}
+
+footer p {
+  margin: 4px 0;
+}
+
+/* ---- phone ---- */
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 28px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .toolbar input[type="search"] {
+    flex-basis: 100%;
+  }
+}
